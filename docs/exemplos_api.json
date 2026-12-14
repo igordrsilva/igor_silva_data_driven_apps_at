@@ -1,0 +1,47 @@
+{
+  "match_summary": {
+    "match_id": 3869685,
+    "home_team": "Argentina",
+    "away_team": "France",
+    "home_score": 3,
+    "away_score": 3,
+    "text": "O duelo terminou 3 x 3 no tempo regular, com a Argentina vencendo por 4 x 2 na disputa de pênaltis. Lionel Messi abriu o placar aos 22 min, cobrando pênalti, e marcou novamente aos 107 min em jogada aberta, enquanto Ángel Di María fez o segundo gol argentino aos 35 min, com assistência de Alexis Mac Allister. Kylian Mbappé foi o destaque francês, convertendo pênalti aos 79 min, marcando de jogada aos 80 min com assistência de Marcus Thuram e anotando o último pênalti na série decisiva. Os cartões amarelos mais relevantes foram para Enzo Fernández (Argentina) e Adrien Rabiot (França) na primeira etapa, além de Marcus Thuram, Olivier Giroud, Marcos Acuña, Leandro Paredes, Gonzalo Montiel e Damián Martínez (na disputa de pênaltis)."
+  },
+  "player_profile": {
+    "match_id": 3869685,
+    "jogador": "Lionel Andrés Messi Cuccittini",
+    "time": "Argentina",
+    "camisa": 10,
+    "posicoes": [
+      "Right Center Forward",
+      "Right Wing"
+    ],
+    "minutos": 124.0,
+    "passes": 60,
+    "passes_certos": 49,
+    "precisao_passes": 81.7,
+    "finalizacoes": 5,
+    "no_alvo": 4,
+    "gols": 2,
+    "assistencias": 0,
+    "desarmes": 2,
+    "interceptacoes": 0,
+    "faltas": 2,
+    "xg": 1.46
+  },
+  "match_narration_formal": {
+    "match_id": 3869685,
+    "style": "formal",
+    "text": "**Boletim Oficial – Confronto Argentina × France (120 min + pênaltis)**  \n\n22' – Lionel Andrés Messi Cuccittini (ARG) converte pênalti (xG 0.78).  \n35' – Ángel Fabián Di María Hernández (ARG) marca em jogada aberta, assistência de Alexis Mac Allister (xG 0.30).  \n40' – Substituição (FRA): Ousmane Dembélé sai, entra Randal Kolo Muani.  \n41' – Substituição (FRA): Olivier Giroud sai, entra Marcus Thuram.  \n51' – Cartão amarelo a Enzo Fernandez (ARG).  \n54' – Cartão amarelo a Adrien Rabiot (FRA).  \n63' – Substituição (ARG): Ángel Fabián Di María Hernández sai, entra Marcos Javier Acuña.  \n70' – Substituição (FRA): Theo Bernard François Hernández sai, entra Eduardo Camavinga.  \n70' – Substituição (FRA): Antoine Griezmann sai, entra Kingsley Coman.  \n79' – Kylian Mbappé Lottin (FRA) converte pênalti (xG 0.78).  \n80' – Kylian Mbappé Lottin (FRA) marca em jogada aberta, assistência de Marcus Thuram (xG 0.10).  \n86' – Cartão amarelo a Marcus Thuram (FRA).  \n90' – Substituição (ARG): Nahuel Molina Lucero sai, entra Gonzalo Ariel Montiel.  \n94' – Cartão amarelo a Olivier Giroud (FRA).  \n95' – Substituição (FRA): Adrien Rabiot sai, entra Youssouf Fofana.  \n97' – Cartão amarelo a Marcos Javier Acuña (ARG).  \n101' – Substituição (ARG): Rodrigo Javier De Paul sai, entra Leandro Daniel Paredes.  \n101' – Substituição (ARG): Julián Álvarez sai, entra Lautaro Javier Martínez.  \n107' – Lionel Andrés Messi Cuccittini (ARG) marca em jogada aberta (xG 0.49).  \n112' – Substituição (FRA): Raphaël Varane sai, entra Ibrahima Konaté.  \n113' – Cartão amarelo a Leandro Daniel Paredes (ARG).  \n115' – Substituição (ARG): Alexis Mac Allister sai, entra Germán Alejandro Pezzella.  \n115' – Cartão amarelo a Gonzalo Ariel Montiel (ARG).  \n117' – Kylian Mbappé Lottin (FRA) converte pênalti (xG 0.78).  \n120' – Substituição (FRA): Jules Koundé sai, entra Axel Disasi.  \n120' – Substituição (ARG): Nicolás Alejandro Tagliafico sai, entra Paulo Bruno Exequiel Dybala.  \n\n**Sequência de pênaltis (Argentina 4 × 2 France)**  \n1. Kylian Mbappé Lottin (FRA) – gol.  \n2. Lionel Andrés Messi Cuccittini (ARG) – gol.  \n3. Paulo Bruno Exequiel Dybala (ARG) – gol.  \n4. Leandro Daniel Paredes (ARG) – gol.  \n5. Cartão amarelo a Damián Emiliano Martínez (ARG).  \n6. Randal Kolo Muani (FRA) – gol.  \n7. Gonzalo Ariel Montiel (ARG) – gol.  \n\nResultado final: **Argentina 3 × 3 France (pênaltis 4 × 2).**"
+  },
+  "match_narration_humoristico": {
+    "match_id": 3869685,
+    "style": "humoristico",
+    "text": "**22’** – Messi abre o placar com tranquilidade de quem paga a conta: converte a pênalti e deixa a rede argentina em festa.  \n**35’** – Di María, com aquele drible de “tô só passando”, recebe de Mac Allister e faz o gol de jogada aberta.  \n\n**40’** – Na França, Dembélé sai para “tomar um café”, entra Kolo Muani.  \n**41’** – Giroud dá lugar a Thuram, que já cheira a “cobertura de ataque”.  \n\n**51’** – Enzo Fernández leva amarelo; o árbitro pensa que ele fez falta ao próprio estilo.  \n**54’** – Rabiot também ganha cartão amarelo, provando que o drama pode ser amarelo mesmo.  \n\n**63’** – Di María troca de roupa por Acuña; a troca é mais rápida que fila de lanchonete.  \n\n**70’** – França faz duas mudanças simultâneas: Hernandez sai, Camavinga entra; Griezmann dá lugar a Coman.  \n\n**79’** – Mbappé, já cansado de esperar, converte pênalti.  \n**80’** – Um minuto depois, ele marca de cabeça, com assistência de Thuram – “é gol de gol”.  \n\n**86’** – Thuram leva amarelo; parece que a “cobertura” também cobre a paciência.  \n**94’** – Giroud, que já estava fora, ainda recebe amarelo – a FIFA tem senso de humor.  \n**97’** – Acuña soma outro amarelo ao “coletivo cromático”.  \n\n**90’** – Nahuel Molina sai, Montiel entra, já pronto para o que der e vier.  \n\n**95’** – Rabiot dá lugar a Fofana, que chega para “fazer o frio na barriga”.  \n\n**101’** – De Paul sai, Paredes entra; Álvarez sai, Martínez entra – dupla de “troca de identidade”.  \n\n**107’** – Messi, ainda com a bola nos pés, faz gol de jogada aberta.  \n\n**112’** – Varane sai, Konaté entra, pronto para “segurar a ponte”.  \n\n**113’** – Paredes leva amarelo; a partida já parece um festival de cores.  \n\n**115’** – Mac Allister sai, Pezzella entra; Montiel recebe amarelo, completando a coleção.  \n\n**117’** – Mbappé converte outra pênalti, já quase escrevendo seu próprio livro de “pênaltis”.  \n\n**120’** – Koundé sai, Disasi entra; Tagliafico sai, Dybala entra, pronto para o drama final.  \n\n**Pênaltis** – Mbappé, Messi, Dybala, Paredes marcam; Damián Martínez leva amarelo; Kolo Muani converte; Montiel fecha para a Argentina.  \n\nNo fim, 3 × 3 no tempo regular, mas a Argentina vence nos pênaltis 4 × 2. O estádio vibra, os cartões amarelos formam um arco‑íris e o humor fica garantido!"
+  },
+  "match_narration_tecnico": {
+    "match_id": 3869685,
+    "style": "tecnico",
+    "text": "**Argentina 3 × 3 França – decisão nos pênaltis (Argentina 4 × 2 França)**  \n\n22’ – Lionel Messi abre o placar para a Argentina com pênalti, xG 0.78.  \n\n35’ – Ángel Di María amplia, jogada coletiva finalizada por Messi; assistência de Alexis Mac Allister, xG 0.30.  \n\n40’ – França troca Ousmane Dembélé por Randal Kolo Muani.  \n\n41’ – Substituição francesa: Olivier Giroud sai, entra Marcus Thuram.  \n\n51’ – Cartão amarelo a Enzo Fernandez (ARG).  \n\n54’ – Adrien Rabiot (FRA) recebe amarelo.  \n\n63’ – Di María deixa o campo; entra Marcos Acuña.  \n\n70’ – França faz duas mudanças simultâneas: Theo Bernard Hernández sai, entra Eduardo Camavinga; Antoine Griezmann sai, entra Kingsley Coman.  \n\n79’ – Kylian Mbappé converte pênalti para a França, xG 0.78.  \n\n80’ – Mbappé marca novamente, de bola rolando após assistência de Thuram, xG 0.10.  \n\n86’ – Thuram advertido (amarelo).  \n\n94’ – Giroud recebe amarelo.  \n\n97’ – Acuña amarela.  \n\n90’ – Nahuel Molina sai; entra Gonzalo Montiel.  \n\n95’ – Rabiot substituído por Youssouf Fofana.  \n\n101’ – Rodrigo De Paul sai; entra Leandro Paredes.  \n101’ – Julián Álvarez sai; entra Lautaro Martínez.  \n\n107’ – Messi, ainda em campo, marca de jogada aberta, xG 0.49.  \n\n112’ – Varane deixa a França; entra Ibrahima Konaté.  \n\n113’ – Paredes advertido (amarelo).  \n\n115’ – Mac Allister sai; entra Germán Pezzella.  \n115’ – Montiel recebe amarelo.  \n\n117’ – Mbappé converte pênalti, xG 0.78, igualando 3‑3.  \n\n120’ – França troca Jules Koundé por Axel Disasi; Argentina retira Nicolás Tagliafico, entra Paulo Dybala.  \n\n**Série de pênaltis**  \n- Mbappé (FRA) – gol, xG 0.78  \n- Messi (ARG) – gol, xG 0.78  \n- Dybala (ARG) – gol, xG 0.78  \n- Paredes (ARG) – gol, xG 0.78 (Martínez erra)  \n- Amarelo a Damián Martínez (ARG)  \n- Kolo Muani (FRA) – gol, xG 0.78 (Montiel erra)  \n\nArgentina vence 4‑2 nos pênaltis, conquistando o título."
+  }
+}
